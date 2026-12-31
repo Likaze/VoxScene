@@ -1,0 +1,22 @@
+QWidget {background:#f2f4fa;color:#192943;font:14px 'Microsoft YaHei UI'}
+QFrame#card{background:white;border-radius:14px;border:1px solid #dfe5f1}
+QLabel,QCheckBox{background:transparent}
+#brand{font:bold 21px 'Microsoft YaHei UI';color:#263f9a}
+#heading{font:bold 17px 'Microsoft YaHei UI'}
+#index{background:#e6ecff;color:#4055ba;border-radius:8px;font-weight:bold;padding:5px}
+#tip{color:#50607a;font-size:13px}
+QPushButton,QComboBox,QSpinBox,QDoubleSpinBox,QLineEdit{padding:6px 9px;border:1px solid #d8deeb;border-radius:7px;background:white;min-height:20px}
+QPushButton:hover,QComboBox:hover{background:#eff3ff;border-color:#aabcf3}
+QPushButton#nav{background:transparent;border:none;font-weight:bold;color:#43587d}
+QPushButton#nav:hover{background:#e1e7fa}
+QPushButton#primary{background:#3756c9;color:white;font-weight:bold;border:none;padding:10px 20px}
+QPushButton#primary:hover{background:#233fbd}
+QPushButton#soft{background:#e9efff;color:#2547ae;font-weight:bold;border:none;padding:8px 12px}
+QPushButton#soft:hover{background:#d8e3ff}
+QPlainTextEdit,QListWidget{border:1px solid #dae1ef;border-radius:9px;padding:8px;background:#f9faff;font:16px 'Microsoft YaHei UI'}
+QPlainTextEdit:focus,QLineEdit:focus{border:1px solid #506de1}
+QWidget:disabled{color:#8693ac}
+QScrollBar:vertical{background:#edf0f7;width:9px}
+QScrollBar::handle:vertical{background:#bac6df;border-radius:4px;min-height:30px}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical{height:0px}
+
