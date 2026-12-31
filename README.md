@@ -20,3 +20,9 @@ Video import tries matching SRT, embedded text subtitles and speech transcriptio
 Default processing uses localhost. An external endpoint receives script text and local reference paths if configured. Keep runtime, recordings and settings private. Do not use anyone’s voice without permission or misrepresent generated speech as authentic.
 
 Uses [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS), [pretrained weights](https://huggingface.co/lj1995/GPT-SoVITS), [faster-whisper](https://github.com/SYSTRAN/faster-whisper), [Whisper large-v3](https://huggingface.co/Systran/faster-whisper-large-v3), FFmpeg, uv and PyQt5. Third-party licenses apply separately. No character models or reference clips are distributed.
+
+## Supported character files
+
+- **＋ 导入声音** accepts WAV, MP3, M4A, FLAC, OGG, AAC and the audio track of MP4. Select one or more recordings of the same speaker.
+- **声音 → 选文件** accepts compatible, trusted GPT-SoVITS .ckpt and .pth pairs. Create a voice from a recording first, select both weights and reference audio, then save a preset.
+- Extract ZIP, 7Z or RAR first. RVC .pth + .index pairs and ONNX models are unsupported. Recordings stay local by default.
